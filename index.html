@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harsha M — B.E. in Electronics and Communication (EC), PES Institute of Technology and Management, Shivamogga. Resume, Bio-data, and Projects." />
+  <title>Harsha M | Developer &amp; EC Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    if (!sessionStorage.getItem('splash-seen')) {
+      document.documentElement.classList.add('splash-active');
+    }
+  </script>
+</head>
+<body>
+  <!-- Full-Screen Loading & Welcome Splash Sequence -->
+  <div id="splash-overlay" class="splash-overlay" aria-hidden="true">
+    <div class="splash-stage splash-loader" id="splash-loader">
+      <div class="splash-monogram">
+        <span class="splash-ring"></span>
+        <span class="splash-initials">HM</span>
+      </div>
+      <p class="splash-mono">Loading...</p>
+    </div>
+
+    <div class="splash-stage splash-welcome" id="splash-welcome">
+      <h2 class="splash-heading">Welcome to my page</h2>
+      <p class="splash-subtitle mono">Harsha M &mdash; EC Engineer &amp; Web Developer</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">HM</span>
+        <span>Harsha M</span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Main Navigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">&#127769;</button>
+
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="bento-hero">
+      <div class="container">
+        <div class="bento-grid">
+          <!-- Intro / Title Bento Card -->
+          <article class="glass-card bento-intro fade-in">
+            <div>
+              <span class="eyebrow-pill">B.E. Electronics &amp; Communication &bull; 5th Semester</span>
+              <h1>Hi, I'm Harsha M</h1>
+              <p class="hero-subtitle">PES Institute of Technology and Management, Shivamogga</p>
+              <p class="hero-description">
+                Engineering undergraduate passionate about full-stack web development, backend APIs, cloud platforms, and building practical software tools.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <a href="resume.html" class="btn btn-primary">View Resume</a>
+              <a href="projects.html" class="btn btn-outline">Explore Projects</a>
+              <a href="biodata.html" class="btn btn-outline">Formal Bio-data</a>
+            </div>
+          </article>
+
+          <!-- Profile Stats Bento Card -->
+          <aside class="glass-card bento-stats fade-in" aria-label="Profile Summary">
+            <div class="profile-head">
+              <div class="avatar-circle">HM</div>
+              <div>
+                <h2>Harsha M</h2>
+                <p>Developer &amp; EC Student</p>
+              </div>
+            </div>
+
+            <div class="stats-mini-grid">
+              <div class="stat-tile">
+                <div class="stat-value">3+</div>
+                <div class="stat-label">Deployed Projects</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value">11+</div>
+                <div class="stat-label">Technical Skills</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value">2</div>
+                <div class="stat-label">NPTEL Certifications</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-value">5th</div>
+                <div class="stat-label">Semester B.E. (EC)</div>
+              </div>
+            </div>
+
+            <div class="meta-strip">
+              <span><strong>Location:</strong> Shivamogga, Karnataka</span>
+              <span><strong>Focus:</strong> Web Apps, APIs &amp; Cloud</span>
+              <div>
+                <span style="display: block; margin-bottom: 0.4rem;"><strong>Languages Known:</strong></span>
+                <div class="skills-cloud">
+                  <span class="tech-pill">Kannada</span>
+                  <span class="tech-pill">English</span>
+                  <span class="tech-pill">Hindi</span>
+                  <span class="tech-pill">Tamil</span>
+                  <span class="tech-pill">Telugu</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Contact Quick-Links Bento Card -->
+          <section class="glass-card bento-contact fade-in" aria-label="Contact Quick Links">
+            <h2 class="bento-title">Quick Contact</h2>
+            <p class="bento-sub">Reach out directly or copy my email and phone number in one click.</p>
+
+            <div class="contact-grid">
+              <div class="contact-tile">
+                <a href="tel:+918618079523" class="contact-tile-info">
+                  <span class="contact-tile-label">Phone</span>
+                  <span class="contact-tile-value">+91 8618079523</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="+91 8618079523" data-label="Phone">Copy</button>
+              </div>
+
+              <div class="contact-tile">
+                <a href="mailto:harsham10266@gmail.com" class="contact-tile-info">
+                  <span class="contact-tile-label">Email</span>
+                  <span class="contact-tile-value">harsham10266@gmail.com</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="harsham10266@gmail.com" data-label="Email">Copy</button>
+              </div>
+
+              <a href="https://www.linkedin.com/in/harsham1026/" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <div class="contact-tile-info">
+                  <span class="contact-tile-label">LinkedIn</span>
+                  <span class="contact-tile-value">linkedin.com/in/harsham1026</span>
+                </div>
+                <span class="mono" style="font-size: 0.8rem;">&nearr;</span>
+              </a>
+
+              <a href="https://github.com/harsham1026" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <div class="contact-tile-info">
+                  <span class="contact-tile-label">GitHub</span>
+                  <span class="contact-tile-value">github.com/harsham1026</span>
+                </div>
+                <span class="mono" style="font-size: 0.8rem;">&nearr;</span>
+              </a>
+            </div>
+          </section>
+
+          <!-- Technical Skills Bento Card -->
+          <section class="glass-card bento-skills fade-in" aria-label="Technical Skills">
+            <h2 class="bento-title">Technical Stack</h2>
+            <p class="bento-sub">Languages, web tools, and cloud platforms.</p>
+            <div class="skills-cloud">
+              <span class="tech-pill">HTML5</span>
+              <span class="tech-pill">CSS3</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">jQuery</span>
+              <span class="tech-pill">PHP</span>
+              <span class="tech-pill">Java</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">Git / GitHub</span>
+              <span class="tech-pill">Vercel</span>
+              <span class="tech-pill">Render</span>
+              <span class="tech-pill">Google Apps Script</span>
+            </div>
+          </section>
+
+          <!-- Navigation Bento Cards -->
+          <article class="glass-card bento-nav-card fade-in">
+            <div class="card-icon">&#128196;</div>
+            <h3>Academic &amp; Technical Resume</h3>
+            <p>
+              Complete overview of my B.E. education, technical stack, deployed web projects, and NPTEL certifications — formatted with one-click PDF print support.
+            </p>
+            <a href="resume.html" class="card-link">Open Resume &rarr;</a>
+          </article>
+
+          <article class="glass-card bento-nav-card fade-in">
+            <div class="card-icon">&#128203;</div>
+            <h3>Formal Bio-data</h3>
+            <p>
+              Structured personal and academic bio-data presented in clean key-value cards with languages known, strengths, hobbies, and formal declaration.
+            </p>
+            <a href="biodata.html" class="card-link">View Bio-data &rarr;</a>
+          </article>
+
+          <article class="glass-card bento-nav-card fade-in">
+            <div class="card-icon">&#128187;</div>
+            <h3>Projects &amp; APIs</h3>
+            <p>
+              Interactive showcase featuring PES Quiz Platform, Personal Portfolio, and College API with jQuery category filtering.
+            </p>
+            <a href="projects.html" class="card-link">Browse Projects &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Harsha M. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-notification" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

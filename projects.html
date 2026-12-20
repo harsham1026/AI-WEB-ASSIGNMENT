@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects and APIs showcase of Harsha M — PES Quiz Platform, Personal Portfolio, and College API." />
+  <title>Projects | Harsha M</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">HM</span>
+        <span>Harsha M</span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Main Navigation">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+          </ul>
+        </nav>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">&#127769;</button>
+
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-banner">
+      <div class="container">
+        <h1>Projects</h1>
+        <p>Deployed web applications and backend APIs.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- jQuery Category Filter Bar -->
+      <div class="filter-bar fade-in" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+        <button type="button" class="filter-btn" data-filter="api">Backend &amp; APIs</button>
+      </div>
+
+      <!-- Showcase Grid -->
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="glass-card project-card fade-in" data-category="web">
+          <div class="project-card-top">
+            <span class="badge">Web App</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+          <h3>PES Quiz Platform</h3>
+          <p>
+            Interactive web quiz application designed for fast, engaging student quizzes and assessments, deployed live on Vercel.
+          </p>
+          <div class="project-tags">
+            <span class="tech-pill">HTML5</span>
+            <span class="tech-pill">CSS3</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://pesquiz.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline project-cta">
+              <span>pesquiz.vercel.app</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="glass-card project-card fade-in" data-category="web">
+          <div class="project-card-top">
+            <span class="badge">Web App</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+          <h3>Personal Portfolio (harsha-public)</h3>
+          <p>
+            Responsive web portfolio highlighting my academic journey, technical skills, projects, and developer profile, hosted on Vercel.
+          </p>
+          <div class="project-tags">
+            <span class="tech-pill">HTML5</span>
+            <span class="tech-pill">CSS3</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Vercel</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://harsham.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline project-cta">
+              <span>harsham.vercel.app</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="glass-card project-card fade-in" data-category="api">
+          <div class="project-card-top">
+            <span class="badge">Backend API</span>
+            <span class="tech-pill">Render</span>
+          </div>
+          <h3>College API (collegepes-api)</h3>
+          <p>
+            Backend REST API service built to power college-oriented data endpoints and integrations, deployed and hosted on Render.
+          </p>
+          <div class="project-tags">
+            <span class="tech-pill">REST API</span>
+            <span class="tech-pill">Backend</span>
+            <span class="tech-pill">Render</span>
+          </div>
+          <div class="project-footer">
+            <a href="https://collegepes.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline project-cta">
+              <span>collegepes.vercel.app</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Harsha M. Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
